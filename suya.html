@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Box</title>
+  <style>
+    body {
+      background: #f4f4f4;
+      font-family: Arial, sans-serif;
+      padding: 40px;
+    }
+
+    .box {
+      border: 3px solid #000;
+      height: 150px;
+      width: 400px;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 10px;
+    }
+
+    .box img {
+      height: 100px;
+      width: 100px;
+      object-fit: cover;
+      border: 2px solid red;
+    }
+
+    .box span {
+      font-size: 20px;
+      border: 2px dashed blue;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <img src="https://via.placeholder.com/150" alt="image">
+    <span>Visible Text Area</span>
+  </div>
+
+</body>
+</html>
